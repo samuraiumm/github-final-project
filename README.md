@@ -25,7 +25,7 @@ and prints the interest and the total amount (principal + interest).
 ### Usage
 
 ```bash
-git clone https://github.com/<your-username>/github-final-project.git
+git clone https://github.com/samuraiumm/github-final-project.git
 cd github-final-project
 chmod +x simple-interest.sh
 ./simple-interest.sh

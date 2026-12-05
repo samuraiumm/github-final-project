@@ -14,7 +14,7 @@ Thank you for your interest in this project! **All contributions are welcome**, 
 1. Fork this repository.
 2. Clone your fork:
    ```bash
-   git clone https://github.com/<your-username>/github-final-project.git
+   git clone https://github.com/samuraiumm/github-final-project.git
    ```
 3. Create a branch for your change:
    ```bash
